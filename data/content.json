@@ -1,0 +1,227 @@
+{
+  "contents": [
+    {
+      "id": "claude-code-best-practices",
+      "title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "description": "Comprehensive guide on using Claude Code effectively including agent architecture, prompt engineering, and team collaboration",
+      "key_topics": [
+        "Agent-based development",
+        "Prompt engineering for code generation",
+        "Workflow automation",
+        "Team collaboration with AI"
+      ],
+      "target_personas": [
+        "persona_001",
+        "persona_002",
+        "persona_003",
+        "persona_015"
+      ],
+      "category": "AI Development Tools",
+      "difficulty_level": "intermediate",
+      "estimated_reading_time": "15 minutes",
+      "search_keywords": [
+        "claude code",
+        "ai coding",
+        "best practices",
+        "workflow automation",
+        "agent architecture",
+        "prompt engineering",
+        "ai-assisted development",
+        "developer productivity"
+      ],
+      "value_proposition": "Learn production-ready workflows for AI-assisted development",
+      "content_format": "tutorial",
+      "technical_depth": "medium-high",
+      "audience_level": "intermediate to advanced developers",
+      "primary_use_cases": [
+        "Setting up Claude Code in team environments",
+        "Designing reusable agent architectures",
+        "Writing effective prompts for code generation",
+        "Automating repetitive development tasks"
+      ]
+    },
+    {
+      "id": "data-mesh-vs-warehouse",
+      "title": "Data Mesh vs Data Warehouse: Architectural Decision Framework",
+      "description": "In-depth comparison of data architecture patterns with real-world case studies and decision criteria",
+      "key_topics": [
+        "Data Mesh principles",
+        "Data Warehouse architecture",
+        "Data Lake comparison",
+        "Decision framework",
+        "Migration strategies"
+      ],
+      "target_personas": [
+        "persona_004",
+        "persona_005",
+        "persona_006"
+      ],
+      "category": "Data Architecture",
+      "difficulty_level": "advanced",
+      "estimated_reading_time": "20 minutes",
+      "search_keywords": [
+        "data mesh",
+        "data warehouse",
+        "data lake",
+        "data architecture",
+        "enterprise data strategy",
+        "distributed data ownership",
+        "data governance",
+        "architectural decision",
+        "data platform"
+      ],
+      "value_proposition": "Make informed architectural decisions with comprehensive comparison and real-world case studies",
+      "content_format": "deep-dive analysis",
+      "technical_depth": "high",
+      "audience_level": "senior data engineers and architects",
+      "primary_use_cases": [
+        "Choosing between Data Mesh and Data Warehouse",
+        "Planning data platform modernization",
+        "Evaluating distributed vs centralized data architecture",
+        "Building organization-wide data strategy"
+      ]
+    },
+    {
+      "id": "google-analytics-mcp",
+      "title": "Automating Google Analytics with Model Context Protocol",
+      "description": "Step-by-step guide to building automated analytics workflows using Claude and MCP",
+      "key_topics": [
+        "MCP integration",
+        "Analytics automation",
+        "Python scripts for GA4",
+        "Dashboard automation"
+      ],
+      "target_personas": [
+        "persona_007",
+        "persona_008",
+        "persona_009"
+      ],
+      "category": "Analytics & Automation",
+      "difficulty_level": "intermediate",
+      "estimated_reading_time": "18 minutes",
+      "search_keywords": [
+        "google analytics mcp",
+        "analytics automation",
+        "ga4 automation",
+        "model context protocol",
+        "claude analytics",
+        "python ga4",
+        "data extraction",
+        "marketing automation",
+        "analytics api"
+      ],
+      "value_proposition": "Automate analytics workflows and save hours of manual reporting with AI-powered data extraction",
+      "content_format": "step-by-step tutorial",
+      "technical_depth": "medium",
+      "audience_level": "data analysts and growth marketers with basic Python knowledge",
+      "primary_use_cases": [
+        "Automating GA4 data extraction",
+        "Building custom analytics dashboards",
+        "Creating scheduled reports",
+        "Integrating analytics into product workflows"
+      ]
+    },
+    {
+      "id": "screenshot-to-code",
+      "title": "AI-Powered Screenshot to Code: Tools and Techniques",
+      "description": "Comprehensive review of vision-to-code AI tools with practical implementation guides",
+      "key_topics": [
+        "Vision-to-code models",
+        "Tool comparison (Claude, GPT-4V, etc.)",
+        "Frontend code generation",
+        "Productivity workflows"
+      ],
+      "target_personas": [
+        "persona_010",
+        "persona_011",
+        "persona_015"
+      ],
+      "category": "AI-Powered Development",
+      "difficulty_level": "beginner-intermediate",
+      "estimated_reading_time": "12 minutes",
+      "search_keywords": [
+        "screenshot to code",
+        "vision to code",
+        "ai design to code",
+        "gpt-4v",
+        "claude vision",
+        "frontend automation",
+        "prototyping tools",
+        "ai code generation",
+        "design conversion"
+      ],
+      "value_proposition": "Accelerate frontend development by converting designs to code in minutes instead of hours",
+      "content_format": "tool comparison and tutorial",
+      "technical_depth": "low-medium",
+      "audience_level": "web developers and designers",
+      "primary_use_cases": [
+        "Rapid prototyping from design mockups",
+        "Converting Figma/Sketch designs to code",
+        "Accelerating freelance development projects",
+        "Building MVPs quickly"
+      ]
+    },
+    {
+      "id": "graphrag-agentic-ai",
+      "title": "GraphRAG and Multi-Agent Systems: Advanced AI Architecture",
+      "description": "Deep dive into GraphRAG implementation and building production-grade agentic AI systems",
+      "key_topics": [
+        "GraphRAG architecture",
+        "Knowledge graph integration",
+        "Multi-agent coordination",
+        "Production deployment"
+      ],
+      "target_personas": [
+        "persona_012",
+        "persona_013",
+        "persona_014"
+      ],
+      "category": "Advanced AI",
+      "difficulty_level": "advanced",
+      "estimated_reading_time": "25 minutes",
+      "search_keywords": [
+        "graphrag",
+        "agentic ai",
+        "multi-agent systems",
+        "knowledge graph",
+        "rag architecture",
+        "graph neural networks",
+        "production ai",
+        "llm systems",
+        "agent coordination",
+        "ai infrastructure"
+      ],
+      "value_proposition": "Build production-ready agentic AI systems with advanced GraphRAG architecture and real-world deployment strategies",
+      "content_format": "technical deep-dive",
+      "technical_depth": "very high",
+      "audience_level": "AI researchers and senior ML engineers",
+      "primary_use_cases": [
+        "Implementing GraphRAG in production",
+        "Building multi-agent AI systems",
+        "Integrating knowledge graphs with LLMs",
+        "Scaling agentic AI infrastructure"
+      ]
+    }
+  ],
+  "metadata": {
+    "total_contents": 5,
+    "categories": [
+      "AI Development Tools",
+      "Data Architecture",
+      "Analytics & Automation",
+      "AI-Powered Development",
+      "Advanced AI"
+    ],
+    "difficulty_levels": {
+      "beginner-intermediate": 1,
+      "intermediate": 2,
+      "advanced": 2
+    },
+    "total_personas_targeted": 15,
+    "average_reading_time": "18 minutes",
+    "content_diversity": "High - covers development tools, data architecture, analytics, and advanced AI",
+    "creation_date": "2025-10-19",
+    "project": "SSR Repeater Survey for Blog Content Strategy",
+    "version": "1.0"
+  }
+}

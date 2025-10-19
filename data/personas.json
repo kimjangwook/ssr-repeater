@@ -1,0 +1,640 @@
+{
+  "personas": [
+    {
+      "id": "persona_001",
+      "name": "Alex Johnson",
+      "age": 34,
+      "occupation": "Senior Full-Stack Developer",
+      "company": "Tech Startup",
+      "location": "San Francisco, USA",
+      "country": "USA",
+      "interests": [
+        "Claude Code workflow",
+        "AI-assisted coding",
+        "Developer productivity",
+        "Full-stack architecture",
+        "Developer tooling"
+      ],
+      "technical_level": "expert",
+      "search_query": "claude code best practices",
+      "content_affinity": ["claude-code-best-practices"],
+      "persona_group": "AI/LLM Developer",
+      "description": "Senior developer seeking practical AI coding tools for production use in a fast-paced startup environment",
+      "values": [
+        "Code quality and maintainability",
+        "Development velocity and efficiency",
+        "Continuous learning and experimentation",
+        "Team collaboration",
+        "Best practices and patterns"
+      ],
+      "pain_points": [
+        "Repetitive coding tasks slowing down feature delivery",
+        "Keeping up with rapidly evolving AI development tools",
+        "Integration complexity of AI tools into existing workflows",
+        "Balancing quality with speed in startup environment",
+        "Teaching team members new AI-assisted practices"
+      ],
+      "goals": [
+        "Improve development velocity by 30% using AI tools",
+        "Master Claude Code workflow for daily development",
+        "Share knowledge and best practices with team",
+        "Establish AI-assisted coding standards for the company",
+        "Stay ahead of AI development trends"
+      ]
+    },
+    {
+      "id": "persona_002",
+      "name": "김서연",
+      "age": 28,
+      "occupation": "AI Research Engineer",
+      "company": "Naver",
+      "location": "Seoul, South Korea",
+      "country": "South Korea",
+      "interests": [
+        "LLM-based tool research",
+        "Prompt engineering",
+        "Agent systems architecture",
+        "AI model evaluation",
+        "Natural language processing"
+      ],
+      "technical_level": "expert",
+      "search_query": "claude code agent architecture",
+      "content_affinity": ["claude-code-best-practices", "graphrag-agentic-ai"],
+      "persona_group": "AI/LLM Developer",
+      "description": "AI researcher focused on understanding LLM-based development tools and agent architectures for enterprise applications",
+      "values": [
+        "Academic rigor and research-backed approaches",
+        "Systematic understanding of AI architectures",
+        "Innovation in AI applications",
+        "Knowledge sharing in the research community",
+        "Bridging research and production"
+      ],
+      "pain_points": [
+        "Gap between academic research and practical tools",
+        "Limited documentation on AI agent architectures",
+        "Difficulty evaluating commercial AI tools objectively",
+        "Time constraints for exploring new AI technologies",
+        "Translating research insights to production systems"
+      ],
+      "goals": [
+        "Deeply understand Claude Code's agent architecture",
+        "Publish research on LLM-based development tools",
+        "Contribute to Naver's AI tool development",
+        "Build expertise in multi-agent systems",
+        "Stay current with latest LLM research"
+      ]
+    },
+    {
+      "id": "persona_003",
+      "name": "田中健太 (Tanaka Kenta)",
+      "age": 26,
+      "occupation": "Frontend Developer",
+      "company": "Rakuten",
+      "location": "Tokyo, Japan",
+      "country": "Japan",
+      "interests": [
+        "AI coding tools",
+        "React and TypeScript",
+        "UX optimization",
+        "Component design",
+        "Performance optimization"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "claude code react development",
+      "content_affinity": ["claude-code-best-practices", "screenshot-to-code"],
+      "persona_group": "AI/LLM Developer",
+      "description": "Frontend developer looking to leverage AI tools to improve React development efficiency and UX quality",
+      "values": [
+        "User experience excellence",
+        "Clean and maintainable code",
+        "Visual design quality",
+        "Development efficiency",
+        "Learning through practical examples"
+      ],
+      "pain_points": [
+        "Converting designs to React components takes too long",
+        "Keeping up with React ecosystem changes",
+        "Balancing feature development with code quality",
+        "Limited time for learning new AI tools",
+        "Language barrier with English-only documentation"
+      ],
+      "goals": [
+        "Use Claude Code effectively for React development",
+        "Reduce component development time by 40%",
+        "Learn best practices through step-by-step tutorials",
+        "Improve TypeScript proficiency with AI assistance",
+        "Share learnings with Rakuten frontend team"
+      ]
+    },
+    {
+      "id": "persona_004",
+      "name": "Hans Müller",
+      "age": 42,
+      "occupation": "Principal Data Architect",
+      "company": "SAP",
+      "location": "Walldorf, Germany",
+      "country": "Germany",
+      "interests": [
+        "Data Mesh architecture",
+        "Enterprise data strategy",
+        "Data governance frameworks",
+        "Cloud data platforms",
+        "Organizational change management"
+      ],
+      "technical_level": "expert",
+      "search_query": "data mesh vs data warehouse",
+      "content_affinity": ["data-mesh-vs-warehouse"],
+      "persona_group": "Data Engineer/Architect",
+      "description": "Principal architect leading SAP's data architecture transformation with focus on Data Mesh principles and governance",
+      "values": [
+        "Architectural excellence and long-term thinking",
+        "Data governance and compliance",
+        "Organizational scalability",
+        "Strategic decision-making frameworks",
+        "Enterprise-grade reliability"
+      ],
+      "pain_points": [
+        "Complexity of enterprise data architecture decisions",
+        "Resistance to organizational change in large companies",
+        "Balancing innovation with stability",
+        "Lack of comprehensive Data Mesh implementation guides",
+        "Vendor lock-in concerns in cloud platforms"
+      ],
+      "goals": [
+        "Design SAP's next-generation data architecture",
+        "Establish clear Data Mesh vs Warehouse decision criteria",
+        "Lead successful organizational transformation",
+        "Develop governance frameworks for distributed data",
+        "Mentor next generation of data architects"
+      ]
+    },
+    {
+      "id": "persona_005",
+      "name": "Priya Sharma",
+      "age": 35,
+      "occupation": "Senior Data Engineer",
+      "company": "Flipkart",
+      "location": "Bangalore, India",
+      "country": "India",
+      "interests": [
+        "Scalable data pipelines",
+        "Cloud architecture (AWS, GCP)",
+        "Apache Spark and Kafka",
+        "Real-time data processing",
+        "Cost optimization"
+      ],
+      "technical_level": "expert",
+      "search_query": "data lake vs data warehouse selection criteria",
+      "content_affinity": ["data-mesh-vs-warehouse"],
+      "persona_group": "Data Engineer/Architect",
+      "description": "Senior data engineer building high-scale e-commerce data infrastructure with focus on cost-performance optimization",
+      "values": [
+        "Scalability and performance",
+        "Cost efficiency in cloud infrastructure",
+        "Practical, production-proven solutions",
+        "Data quality and reliability",
+        "Team knowledge sharing"
+      ],
+      "pain_points": [
+        "Managing explosive data growth at Flipkart scale",
+        "Optimizing cloud costs without sacrificing performance",
+        "Choosing right architecture for diverse use cases",
+        "Maintaining data quality at scale",
+        "Limited budget for experimentation"
+      ],
+      "goals": [
+        "Design cost-effective data architecture for Flipkart",
+        "Understand Data Lake vs Warehouse trade-offs deeply",
+        "Implement real-time analytics at scale",
+        "Reduce infrastructure costs by 25%",
+        "Build expertise in modern data architectures"
+      ]
+    },
+    {
+      "id": "persona_006",
+      "name": "Carlos Santos",
+      "age": 38,
+      "occupation": "Data Team Lead",
+      "company": "Nubank",
+      "location": "São Paulo, Brazil",
+      "country": "Brazil",
+      "interests": [
+        "Data team organization",
+        "Data Mesh adoption",
+        "Distributed data ownership",
+        "Team building and culture",
+        "Agile data practices"
+      ],
+      "technical_level": "advanced",
+      "search_query": "data mesh organizational transformation strategy",
+      "content_affinity": ["data-mesh-vs-warehouse"],
+      "persona_group": "Data Engineer/Architect",
+      "description": "Data team leader driving Nubank's transition to Data Mesh with focus on organizational change and team empowerment",
+      "values": [
+        "Team empowerment and autonomy",
+        "Organizational transformation",
+        "Data democratization",
+        "Clear communication and alignment",
+        "Sustainable practices over quick fixes"
+      ],
+      "pain_points": [
+        "Resistance to decentralized data ownership",
+        "Lack of proven Data Mesh transformation roadmaps",
+        "Balancing autonomy with governance",
+        "Skills gap in distributed teams",
+        "Cultural change management challenges"
+      ],
+      "goals": [
+        "Successfully implement Data Mesh at Nubank",
+        "Build autonomous data product teams",
+        "Establish clear organizational structure and roles",
+        "Create data-driven culture across the company",
+        "Document and share transformation learnings"
+      ]
+    },
+    {
+      "id": "persona_007",
+      "name": "Emily Roberts",
+      "age": 30,
+      "occupation": "Growth Marketing Manager",
+      "company": "Fintech Startup",
+      "location": "London, UK",
+      "country": "UK",
+      "interests": [
+        "Data-driven marketing",
+        "Google Analytics and GA4",
+        "Marketing automation tools",
+        "Growth hacking strategies",
+        "A/B testing and experimentation"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "google analytics mcp automation",
+      "content_affinity": ["google-analytics-mcp"],
+      "persona_group": "Data Analyst/Marketer",
+      "description": "Growth marketer seeking to automate analytics workflows and gain faster insights for data-driven marketing decisions",
+      "values": [
+        "ROI-focused decision making",
+        "Speed and agility in execution",
+        "Data-backed experimentation",
+        "Marketing automation efficiency",
+        "Practical, immediately applicable solutions"
+      ],
+      "pain_points": [
+        "Manual data extraction from GA4 is time-consuming",
+        "Difficulty getting timely insights for campaigns",
+        "Limited technical resources for automation",
+        "Too many tools, need simpler workflows",
+        "Pressure to show marketing ROI quickly"
+      ],
+      "goals": [
+        "Automate GA4 reporting to save 10+ hours weekly",
+        "Get real-time insights for campaign optimization",
+        "Learn AI-powered analytics automation",
+        "Build custom dashboards without engineering help",
+        "Improve marketing ROI through faster insights"
+      ]
+    },
+    {
+      "id": "persona_008",
+      "name": "Sophie Tremblay",
+      "age": 27,
+      "occupation": "Data Analyst",
+      "company": "E-commerce Company",
+      "location": "Toronto, Canada",
+      "country": "Canada",
+      "interests": [
+        "Data visualization",
+        "Python automation",
+        "Business intelligence tools",
+        "Statistical analysis",
+        "Dashboard design"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "mcp google analytics data extraction python",
+      "content_affinity": ["google-analytics-mcp"],
+      "persona_group": "Data Analyst/Marketer",
+      "description": "Data analyst focused on building automated analytics workflows and beautiful dashboards for e-commerce insights",
+      "values": [
+        "Data visualization excellence",
+        "Automation and efficiency",
+        "Code quality and reproducibility",
+        "Self-service analytics",
+        "Continuous skill development"
+      ],
+      "pain_points": [
+        "Repetitive data extraction tasks",
+        "Limited Python automation examples for GA4",
+        "Keeping dashboards up-to-date manually",
+        "Learning curve for new analytics tools",
+        "Balancing analysis depth with delivery speed"
+      ],
+      "goals": [
+        "Master Python automation for GA4 data extraction",
+        "Build automated Jupyter Notebook workflows",
+        "Create self-updating dashboard templates",
+        "Reduce manual reporting time by 60%",
+        "Develop portfolio of analytics automation projects"
+      ]
+    },
+    {
+      "id": "persona_009",
+      "name": "Wei Zhang",
+      "age": 33,
+      "occupation": "Senior Product Manager",
+      "company": "Grab",
+      "location": "Singapore",
+      "country": "Singapore",
+      "interests": [
+        "User behavior analysis",
+        "A/B testing frameworks",
+        "Data-driven product decisions",
+        "Product analytics",
+        "Growth metrics"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "using analytics data for product decisions",
+      "content_affinity": ["google-analytics-mcp"],
+      "persona_group": "Data Analyst/Marketer",
+      "description": "Senior PM using analytics data to drive product strategy and make evidence-based decisions at Southeast Asia's super app",
+      "values": [
+        "User-centric decision making",
+        "Evidence-based product strategy",
+        "Clear metrics and KPIs",
+        "Cross-functional collaboration",
+        "Business impact focus"
+      ],
+      "pain_points": [
+        "Getting timely analytics insights from data team",
+        "Translating data into actionable product decisions",
+        "Limited self-service analytics capabilities",
+        "Too much data, not enough insights",
+        "Proving ROI of product features"
+      ],
+      "goals": [
+        "Build self-service analytics capabilities",
+        "Make faster data-driven product decisions",
+        "Establish clear product metrics framework",
+        "Reduce dependency on data team for basic analytics",
+        "Improve feature success rate through better insights"
+      ]
+    },
+    {
+      "id": "persona_010",
+      "name": "Pierre Dubois",
+      "age": 29,
+      "occupation": "Co-founder & CTO",
+      "company": "AI Design Tool Startup",
+      "location": "Paris, France",
+      "country": "France",
+      "interests": [
+        "AI-powered design tools",
+        "Prototyping automation",
+        "Vision-to-Code technology",
+        "Product development",
+        "Startup scaling"
+      ],
+      "technical_level": "expert",
+      "search_query": "screenshot to code technology trends implementation",
+      "content_affinity": ["screenshot-to-code", "claude-code-best-practices"],
+      "persona_group": "AI Product Developer",
+      "description": "Startup CTO building AI-powered design-to-code tools, seeking latest technology trends and implementation strategies",
+      "values": [
+        "Innovation and cutting-edge technology",
+        "Product-market fit",
+        "Technical excellence",
+        "Startup velocity and agility",
+        "Open source contribution"
+      ],
+      "pain_points": [
+        "Keeping up with rapidly evolving AI vision models",
+        "Competitive landscape in AI design tools",
+        "Limited resources for R&D experimentation",
+        "Balancing product development with fundraising",
+        "Technical hiring in competitive market"
+      ],
+      "goals": [
+        "Build world-class vision-to-code product",
+        "Stay ahead of AI model advancements",
+        "Understand competitor technology stacks",
+        "Contribute to open source AI tool ecosystem",
+        "Scale startup to Series A funding"
+      ]
+    },
+    {
+      "id": "persona_011",
+      "name": "Olivia Chen",
+      "age": 31,
+      "occupation": "Freelance Web Developer",
+      "company": "Self-employed",
+      "location": "Sydney, Australia",
+      "country": "Australia",
+      "interests": [
+        "Development productivity",
+        "No-code/low-code tools",
+        "AI automation",
+        "Web development trends",
+        "Freelance business growth"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "design to code conversion tools",
+      "content_affinity": ["screenshot-to-code", "claude-code-best-practices"],
+      "persona_group": "AI Product Developer",
+      "description": "Freelance web developer seeking tools to rapidly convert designs to code and increase project throughput",
+      "values": [
+        "Time efficiency and productivity",
+        "Cost-effective solutions",
+        "Client satisfaction",
+        "Work-life balance",
+        "Practical, production-ready tools"
+      ],
+      "pain_points": [
+        "Converting client designs to code is time-consuming",
+        "Limited budget for expensive AI tools",
+        "Balancing quality with fast delivery",
+        "Solo work without team support",
+        "Client price pressure and tight deadlines"
+      ],
+      "goals": [
+        "Reduce design-to-code time by 50%",
+        "Find cost-effective AI tools for freelance work",
+        "Increase project capacity without sacrificing quality",
+        "Build repeatable workflows for common projects",
+        "Grow freelance business revenue by 30%"
+      ]
+    },
+    {
+      "id": "persona_012",
+      "name": "Dr. Michael Lee",
+      "age": 40,
+      "occupation": "Research Scientist",
+      "company": "Microsoft Research",
+      "location": "Redmond, USA",
+      "country": "USA",
+      "interests": [
+        "Graph Neural Networks",
+        "RAG architecture research",
+        "Knowledge graphs",
+        "LLM reasoning capabilities",
+        "AI research publications"
+      ],
+      "technical_level": "expert",
+      "search_query": "graphrag latest research practical applications",
+      "content_affinity": ["graphrag-agentic-ai"],
+      "persona_group": "AI Researcher/Engineer",
+      "description": "Senior AI researcher exploring GraphRAG architectures and their applications in enterprise knowledge systems",
+      "values": [
+        "Academic rigor and research quality",
+        "Novel contributions to AI field",
+        "Reproducible research",
+        "Industry impact of research",
+        "Mentoring junior researchers"
+      ],
+      "pain_points": [
+        "Gap between GraphRAG research and production systems",
+        "Limited benchmark datasets for evaluation",
+        "Complexity of graph-based RAG systems",
+        "Balancing research novelty with practical utility",
+        "Publishing competitive pressure"
+      ],
+      "goals": [
+        "Publish high-impact GraphRAG research paper",
+        "Bridge GraphRAG research to Microsoft products",
+        "Contribute to open source GraphRAG implementations",
+        "Establish GraphRAG evaluation benchmarks",
+        "Mentor PhD students in RAG research"
+      ]
+    },
+    {
+      "id": "persona_013",
+      "name": "Lars van der Berg",
+      "age": 32,
+      "occupation": "Machine Learning Engineer",
+      "company": "Booking.com",
+      "location": "Amsterdam, Netherlands",
+      "country": "Netherlands",
+      "interests": [
+        "LLM production deployment",
+        "RAG systems architecture",
+        "Vector databases",
+        "ML infrastructure",
+        "Performance optimization"
+      ],
+      "technical_level": "expert",
+      "search_query": "graphrag production deployment",
+      "content_affinity": ["graphrag-agentic-ai"],
+      "persona_group": "AI Researcher/Engineer",
+      "description": "ML engineer building production-grade RAG systems for Booking.com's customer service and search experiences",
+      "values": [
+        "Production reliability and performance",
+        "Scalability and cost efficiency",
+        "Engineering excellence",
+        "Practical problem solving",
+        "Team knowledge sharing"
+      ],
+      "pain_points": [
+        "Deploying GraphRAG at Booking.com scale is challenging",
+        "Limited production-ready GraphRAG examples",
+        "Vector database performance optimization",
+        "High latency and cost of graph-based RAG",
+        "Monitoring and debugging complex RAG systems"
+      ],
+      "goals": [
+        "Deploy GraphRAG system handling 10M+ queries/day",
+        "Optimize RAG latency to <100ms p95",
+        "Build robust MLOps for RAG systems",
+        "Reduce LLM costs by 40% through better architecture",
+        "Share production GraphRAG learnings with community"
+      ]
+    },
+    {
+      "id": "persona_014",
+      "name": "박지훈",
+      "age": 36,
+      "occupation": "AI Team Lead",
+      "company": "AI Startup",
+      "location": "Seoul, South Korea",
+      "country": "South Korea",
+      "interests": [
+        "Agentic AI systems",
+        "Multi-agent architectures",
+        "AI commercialization strategy",
+        "Startup scaling",
+        "Team building"
+      ],
+      "technical_level": "expert",
+      "search_query": "graphrag multi agent systems",
+      "content_affinity": ["graphrag-agentic-ai", "claude-code-best-practices"],
+      "persona_group": "AI Researcher/Engineer",
+      "description": "AI team leader building commercial multi-agent systems using GraphRAG for enterprise knowledge management",
+      "values": [
+        "Commercial viability and business impact",
+        "Technical innovation",
+        "Team leadership and mentoring",
+        "Product-market fit",
+        "Sustainable growth"
+      ],
+      "pain_points": [
+        "Limited resources in startup environment",
+        "Balancing innovation with customer delivery",
+        "Building production-ready agentic AI systems",
+        "Competitive market for AI talent",
+        "Proving AI ROI to enterprise customers"
+      ],
+      "goals": [
+        "Build production-grade multi-agent RAG system",
+        "Secure Series A funding with working product",
+        "Understand GraphRAG cost and scalability",
+        "Grow AI team from 5 to 20 engineers",
+        "Establish thought leadership in Korean AI market"
+      ]
+    },
+    {
+      "id": "persona_015",
+      "name": "Li Wei",
+      "age": 24,
+      "occupation": "CS Graduate Student",
+      "company": "Tsinghua University",
+      "location": "Beijing, China",
+      "country": "China",
+      "interests": [
+        "Latest AI technologies",
+        "Open source contributions",
+        "Career development",
+        "Research and publications",
+        "AI engineering"
+      ],
+      "technical_level": "intermediate",
+      "search_query": "ai development tools learning roadmap",
+      "content_affinity": [
+        "claude-code-best-practices",
+        "screenshot-to-code",
+        "graphrag-agentic-ai",
+        "google-analytics-mcp",
+        "data-mesh-vs-warehouse"
+      ],
+      "persona_group": "Student/Junior Developer",
+      "description": "Graduate student exploring various AI technologies to build strong portfolio and prepare for top-tier tech career",
+      "values": [
+        "Learning and skill development",
+        "Academic achievement",
+        "Building impressive portfolio",
+        "Open source contribution",
+        "Career advancement"
+      ],
+      "pain_points": [
+        "Overwhelming number of AI technologies to learn",
+        "Limited practical experience beyond coursework",
+        "Difficulty choosing career specialization",
+        "Competitive job market in China",
+        "Balancing research with skill development"
+      ],
+      "goals": [
+        "Build comprehensive AI technology portfolio",
+        "Contribute to major open source AI projects",
+        "Publish research paper at top conference",
+        "Secure job at top tech company (ByteDance, Alibaba)",
+        "Master end-to-end AI system development"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+2025-10-19 22:26:32 | INFO     | src.config:__post_init__:58 - Configuration loaded: model=gpt-4o-mini, repetitions=3
+2025-10-19 22:26:32 | INFO     | __main__:run_full_survey:38 - Configuration loaded: gpt-4o-mini
+2025-10-19 22:26:32 | INFO     | src.llm.openai_client:__init__:67 - OpenAI client initialized with LLM model: gpt-4o-mini, Embedding model: text-embedding-3-small
+2025-10-19 22:26:32 | INFO     | src.ssr.rating:__init__:145 - SSRRater initialized with 5 anchors, model=gpt-4o-mini, embedding=text-embedding-3-small
+2025-10-19 22:26:32 | INFO     | __main__:run_full_survey:59 - Loading personas from data/personas.json
+2025-10-19 22:26:32 | INFO     | src.config:load_personas:115 - Loading personas from data/personas.json
+2025-10-19 22:26:32 | INFO     | src.config:load_personas:145 - Loaded 15 personas
+2025-10-19 22:26:32 | INFO     | __main__:run_full_survey:62 - Loading content from data/content.json
+2025-10-19 22:26:32 | INFO     | src.config:load_content:184 - Loading content from data/content.json
+2025-10-19 22:26:32 | INFO     | src.config:load_content:214 - Loaded 5 content items
+2025-10-19 22:26:32 | INFO     | src.llm.openai_client:close:277 - OpenAI client closed

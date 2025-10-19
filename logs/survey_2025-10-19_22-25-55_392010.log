@@ -1,0 +1,80 @@
+2025-10-19 22:25:55 | INFO     | src.config:__post_init__:58 - Configuration loaded: model=gpt-4o-mini, repetitions=3
+2025-10-19 22:25:55 | INFO     | __main__:run_full_survey:38 - Configuration loaded: gpt-4o-mini
+2025-10-19 22:25:55 | INFO     | src.llm.openai_client:__init__:67 - OpenAI client initialized with LLM model: gpt-4o-mini, Embedding model: text-embedding-3-small
+2025-10-19 22:25:55 | INFO     | src.ssr.rating:__init__:145 - SSRRater initialized with 5 anchors, model=gpt-4o-mini, embedding=text-embedding-3-small
+2025-10-19 22:25:55 | INFO     | __main__:run_full_survey:59 - Loading personas from data/personas.json
+2025-10-19 22:25:55 | INFO     | src.config:load_personas:115 - Loading personas from data/personas.json
+2025-10-19 22:25:55 | INFO     | src.config:load_personas:145 - Loaded 15 personas
+2025-10-19 22:25:55 | INFO     | __main__:run_full_survey:62 - Loading content from data/content.json
+2025-10-19 22:25:55 | INFO     | src.config:load_content:184 - Loading content from data/content.json
+2025-10-19 22:25:55 | INFO     | src.config:load_content:214 - Loaded 5 content items
+2025-10-19 22:25:55 | INFO     | __main__:run_full_survey:68 - Limited to 2 personas
+2025-10-19 22:25:55 | INFO     | __main__:run_full_survey:72 - Limited to 2 contents
+2025-10-19 22:25:55 | INFO     | src.survey.simulator:__init__:155 - SurveySimulator initialized: 2 personas × 2 contents × 2 repetitions = 8 total evaluations
+2025-10-19 22:25:55 | INFO     | src.survey.simulator:run_survey:191 - Starting survey execution: 8 evaluations
+2025-10-19 22:25:55 | INFO     | src.survey.simulator:run_survey:192 - Results will be saved to: data/results
+2025-10-19 22:25:55 | INFO     | src.ssr.rating:initialize_anchors:160 - Initializing anchor embeddings...
+2025-10-19 22:25:55 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 5 texts
+2025-10-19 22:25:55 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 51
+2025-10-19 22:25:55 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 57
+2025-10-19 22:25:56 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 45
+2025-10-19 22:25:56 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 53
+2025-10-19 22:25:56 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 48
+2025-10-19 22:25:56 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 5/5 total
+2025-10-19 22:25:56 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 5 embeddings generated
+2025-10-19 22:25:56 | SUCCESS  | src.ssr.rating:initialize_anchors:172 - Successfully initialized 5 anchor embeddings
+2025-10-19 22:25:56 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_001, content=claude-code-best-practices
+2025-10-19 22:25:58 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 494 characters, tokens used: 342
+2025-10-19 22:25:58 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:25:58 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 82
+2025-10-19 22:25:58 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:25:58 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:25:58 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_001, content=claude-code-best-practices
+2025-10-19 22:26:00 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 533 characters, tokens used: 351
+2025-10-19 22:26:00 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:00 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 91
+2025-10-19 22:26:00 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:00 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:00 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_001, content=data-mesh-vs-warehouse
+2025-10-19 22:26:01 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 548 characters, tokens used: 346
+2025-10-19 22:26:01 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:02 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 92
+2025-10-19 22:26:02 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:02 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:02 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_001, content=data-mesh-vs-warehouse
+2025-10-19 22:26:04 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 653 characters, tokens used: 367
+2025-10-19 22:26:04 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:04 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 110
+2025-10-19 22:26:04 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:04 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:04 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_002, content=claude-code-best-practices
+2025-10-19 22:26:05 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 576 characters, tokens used: 357
+2025-10-19 22:26:05 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:06 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 99
+2025-10-19 22:26:06 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:06 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:06 | INFO     | src.survey.simulator:_save_intermediate_results:318 - Saved intermediate results: 5 records to data/results/intermediate_results_20251019_222606.json
+2025-10-19 22:26:06 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_002, content=claude-code-best-practices
+2025-10-19 22:26:08 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 490 characters, tokens used: 343
+2025-10-19 22:26:08 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:09 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 86
+2025-10-19 22:26:09 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:09 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:09 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_002, content=data-mesh-vs-warehouse
+2025-10-19 22:26:10 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 532 characters, tokens used: 343
+2025-10-19 22:26:10 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:10 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 89
+2025-10-19 22:26:10 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:10 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:11 | INFO     | src.ssr.rater:rate:149 - Rating persona=persona_002, content=data-mesh-vs-warehouse
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:generate_response:129 - Generated response: 512 characters, tokens used: 341
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:batch_embed:242 - Starting batch embedding for 1 texts
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:get_embedding:190 - Generated embedding: dimension=1536, tokens used: 87
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:batch_embed:258 - Batch 1 completed: 1/1 total
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:batch_embed:267 - Batch embedding completed: 1 embeddings generated
+2025-10-19 22:26:13 | INFO     | src.survey.simulator:run_survey:240 - Survey complete: 8 successful, 0 failed
+2025-10-19 22:26:13 | INFO     | src.survey.simulator:_save_results:350 - Final results saved:
+2025-10-19 22:26:13 | INFO     | src.survey.simulator:_save_results:351 -   JSON: data/results/survey_results_20251019_222613.json
+2025-10-19 22:26:13 | INFO     | src.survey.simulator:_save_results:352 -   CSV: data/results/survey_results_20251019_222613.csv
+2025-10-19 22:26:13 | INFO     | src.survey.simulator:_save_results:353 -   Summary: data/results/survey_summary_20251019_222613.json
+2025-10-19 22:26:13 | INFO     | src.llm.openai_client:close:277 - OpenAI client closed

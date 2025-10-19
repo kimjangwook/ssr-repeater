@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "timestamp": "20251019_222516",
+    "total_personas": 2,
+    "total_contents": 2,
+    "repetitions": 2,
+    "results_count": 5
+  },
+  "results": [
+    {
+      "timestamp": "2025-10-19T22:25:06.814304",
+      "persona_id": "persona_001",
+      "persona_name": "Alex Johnson",
+      "content_id": "claude-code-best-practices",
+      "content_title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "repetition": 1,
+      "text_response": "I found the blog post on Claude Code best practices incredibly relevant, especially given my goal of mastering AI-assisted coding workflows. The insights on agent-based development and prompt engineering could significantly help in automating repetitive tasks, which is one of my pain points. I’ll definitely subscribe for updates and explore sharing this resource with my team to enhance our collective understanding and integration of these tools into our workflow.",
+      "probability_distribution": [
+        0.1829509761274498,
+        0.18897387427356738,
+        0.1915957070309892,
+        0.21928284062074638,
+        0.21719660194724733
+      ],
+      "expected_rating": 3.098800217986774,
+      "most_likely_rating": 4,
+      "anchor_similarities": {
+        "1": 0.3024488932498954,
+        "2": 0.33483944045937103,
+        "3": 0.3486181257045532,
+        "4": 0.4835930725303755,
+        "5": 0.4740336094386534
+      }
+    },
+    {
+      "timestamp": "2025-10-19T22:25:09.420614",
+      "persona_id": "persona_001",
+      "persona_name": "Alex Johnson",
+      "content_id": "claude-code-best-practices",
+      "content_title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "repetition": 2,
+      "text_response": "I found the blog post on Claude Code best practices to be incredibly relevant to my work, especially with my goal of mastering the Claude Code workflow and improving development velocity. The focus on agent-based development and prompt engineering aligns perfectly with the challenges I'm facing in streamlining repetitive tasks. I'll definitely be subscribing for updates and sharing this resource with my team, as I believe the insights could significantly enhance our collaborative efforts and overall productivity.",
+      "probability_distribution": [
+        0.18409682133215302,
+        0.18958739056366414,
+        0.19074113853407215,
+        0.21809670868390685,
+        0.21747794088620367
+      ],
+      "expected_rating": 3.0952715572283434,
+      "most_likely_rating": 4,
+      "anchor_similarities": {
+        "1": 0.3037395611244681,
+        "2": 0.33312782116296913,
+        "3": 0.3391949521892552,
+        "4": 0.47321632125542396,
+        "5": 0.47037516319194383
+      }
+    },
+    {
+      "timestamp": "2025-10-19T22:25:11.662640",
+      "persona_id": "persona_001",
+      "persona_name": "Alex Johnson",
+      "content_id": "data-mesh-vs-warehouse",
+      "content_title": "Data Mesh vs Data Warehouse: Architectural Decision Framework",
+      "repetition": 1,
+      "text_response": "As a Senior Full-Stack Developer, I find the comparison between Data Mesh and Data Warehouse particularly relevant to my interests in architecture and improving developer productivity. The decision framework and migration strategies discussed could offer valuable insights as I explore how data architecture impacts our projects. I'll definitely consider returning to this blog for future updates and may share it with my team to spark discussions on integrating these ideas into our workflow.",
+      "probability_distribution": [
+        0.18745188952791028,
+        0.1943332978305056,
+        0.19438982316411785,
+        0.21648666826999832,
+        0.2073383212074681
+      ],
+      "expected_rating": 3.0619262337986086,
+      "most_likely_rating": 4,
+      "anchor_similarities": {
+        "1": 0.27655677821980895,
+        "2": 0.3126092699104593,
+        "3": 0.3129000955956721,
+        "4": 0.42056352203540526,
+        "5": 0.37738641597090367
+      }
+    },
+    {
+      "timestamp": "2025-10-19T22:25:13.821674",
+      "persona_id": "persona_001",
+      "persona_name": "Alex Johnson",
+      "content_id": "data-mesh-vs-warehouse",
+      "content_title": "Data Mesh vs Data Warehouse: Architectural Decision Framework",
+      "repetition": 2,
+      "text_response": "As a Senior Full-Stack Developer focused on improving development velocity and mastering workflows, I find the insights on data architecture patterns in this blog post highly relevant. The comparison between Data Mesh and Data Warehouse, along with the decision framework and migration strategies, could greatly benefit my understanding of data handling in full-stack applications. I would likely return to this blog for more in-depth content and subscribe for updates, as sharing this knowledge with my team aligns with my goal of promoting best practices in our workflows.",
+      "probability_distribution": [
+        0.18700318741837552,
+        0.19167465369073725,
+        0.19080231503983133,
+        0.22075201226930935,
+        0.20976783158174656
+      ],
+      "expected_rating": 3.074606646905314,
+      "most_likely_rating": 4,
+      "anchor_similarities": {
+        "1": 0.30413769209792896,
+        "2": 0.3288114530615003,
+        "3": 0.3242499226435833,
+        "4": 0.4700519854158389,
+        "5": 0.4190133856050082
+      }
+    },
+    {
+      "timestamp": "2025-10-19T22:25:16.371646",
+      "persona_id": "persona_002",
+      "persona_name": "김서연",
+      "content_id": "claude-code-best-practices",
+      "content_title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "repetition": 1,
+      "text_response": "I found the blog post on Claude Code extremely relevant to my work and interests, especially with its focus on agent architecture and prompt engineering. The insights on workflow automation and team collaboration with AI could be invaluable as I aim to deepen my understanding of Claude Code and contribute to Naver's AI tool development. I would definitely consider subscribing for updates, as well as sharing this resource with my colleagues who are also exploring LLM-based development tools.",
+      "probability_distribution": [
+        0.1858108553904805,
+        0.18820725369510055,
+        0.19669210677671042,
+        0.21756197308832825,
+        0.21172781104938032
+      ],
+      "expected_rating": 3.0811886307110274,
+      "most_likely_rating": 4,
+      "anchor_similarities": {
+        "1": 0.34644105324061597,
+        "2": 0.3592555723208942,
+        "3": 0.4033513997879941,
+        "4": 0.5041955471126907,
+        "5": 0.47701334303921417
+      }
+    }
+  ]
+}

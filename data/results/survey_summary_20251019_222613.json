@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-19T22:26:13.950913",
+    "total_personas": 2,
+    "total_contents": 2,
+    "repetitions": 2,
+    "total_evaluations": 8
+  },
+  "statistics": {
+    "expected_rating": {
+      "mean": 3.0793965731308157,
+      "std": 0.013107913001390348,
+      "min": 3.06084595982014,
+      "max": 3.0990415899654513,
+      "median": 3.0797358469137257
+    },
+    "most_likely_rating": {
+      "mode": 4,
+      "distribution": {
+        "4": 8
+      }
+    }
+  },
+  "by_persona": {
+    "persona_001": {
+      "name": "Alex Johnson",
+      "count": 4,
+      "mean_rating": 3.087376643763868,
+      "std_rating": 0.011371079033328022
+    },
+    "persona_002": {
+      "name": "김서연",
+      "count": 4,
+      "mean_rating": 3.071416502497764,
+      "std_rating": 0.010089022898668039
+    }
+  },
+  "by_content": {
+    "claude-code-best-practices": {
+      "title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "count": 4,
+      "mean_rating": 3.0884611950317717,
+      "std_rating": 0.009956494376006316
+    },
+    "data-mesh-vs-warehouse": {
+      "title": "Data Mesh vs Data Warehouse: Architectural Decision Framework",
+      "count": 4,
+      "mean_rating": 3.07033195122986,
+      "std_rating": 0.00909188979855977
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "timestamp": "2025-10-19T23:05:36.679514",
+  "metadata": {
+    "timestamp": "2025-10-19T22:35:04.958671",
+    "total_personas": 15,
+    "total_contents": 5,
+    "repetitions": 3,
+    "total_evaluations": 225,
+    "expected_evaluations": 225
+  },
+  "reliability_analysis": {
+    "test_retest_correlations": {
+      "rep1_vs_rep2": {
+        "pearson_r": 0.7301306717176231,
+        "p_value": 1.0652194465758459e-13
+      },
+      "rep1_vs_rep3": {
+        "pearson_r": 0.529770240590028,
+        "p_value": 1.021187045402203e-06
+      },
+      "rep2_vs_rep3": {
+        "pearson_r": 0.6246119236742226,
+        "p_value": 2.115661449017336e-09
+      }
+    },
+    "icc": 0.8330247258823981,
+    "interpretation": "Good reliability"
+  },
+  "descriptive_statistics": {
+    "overall": {
+      "mean": 3.077867764804974,
+      "std": 0.01568883277942852,
+      "min": 3.0103427758620196,
+      "max": 3.1060164488372877,
+      "median": 3.0801087355257435
+    },
+    "by_persona": {
+      "Alex Johnson": {
+        "mean": 3.0880889755499745,
+        "std": 0.011499759452000545,
+        "count": 15
+      },
+      "김서연": {
+        "mean": 3.076788683486089,
+        "std": 0.011420569822467868,
+        "count": 15
+      },
+      "田中健太 (Tanaka Kenta)": {
+        "mean": 3.0648951401121933,
+        "std": 0.024943241626204822,
+        "count": 15
+      },
+      "Hans Müller": {
+        "mean": 3.0681290561972956,
+        "std": 0.009595459971627088,
+        "count": 15
+      },
+      "Priya Sharma": {
+        "mean": 3.0751712771094977,
+        "std": 0.01185495408249079,
+        "count": 15
+      },
+      "Carlos Santos": {
+        "mean": 3.0687608566394093,
+        "std": 0.009203958198787754,
+        "count": 15
+      },
+      "Emily Roberts": {
+        "mean": 3.086890113734379,
+        "std": 0.010668683533868292,
+        "count": 15
+      },
+      "Sophie Tremblay": {
+        "mean": 3.0820456534218086,
+        "std": 0.0073786472556149766,
+        "count": 15
+      },
+      "Wei Zhang": {
+        "mean": 3.0828233623412014,
+        "std": 0.008938909315289404,
+        "count": 15
+      },
+      "Pierre Dubois": {
+        "mean": 3.0855489996972083,
+        "std": 0.010093162021915231,
+        "count": 15
+      },
+      "Olivia Chen": {
+        "mean": 3.082276841688668,
+        "std": 0.014738272115019697,
+        "count": 15
+      },
+      "Dr. Michael Lee": {
+        "mean": 3.05947623718216,
+        "std": 0.024692905499548223,
+        "count": 15
+      },
+      "Lars van der Berg": {
+        "mean": 3.077494771078255,
+        "std": 0.01121799203808881,
+        "count": 15
+      },
+      "박지훈": {
+        "mean": 3.088695415097705,
+        "std": 0.010119009154438917,
+        "count": 15
+      },
+      "Li Wei": {
+        "mean": 3.0809310887387635,
+        "std": 0.011161194601741387,
+        "count": 15
+      }
+    },
+    "by_content": {
+      "Claude Code Best Practices: AI-Powered Development Workflow": {
+        "mean": 3.086109441155563,
+        "std": 0.009019617642817872,
+        "count": 45
+      },
+      "Data Mesh vs Data Warehouse: Architectural Decision Framework": {
+        "mean": 3.069996703979898,
+        "std": 0.015305600223180527,
+        "count": 45
+      },
+      "Automating Google Analytics with Model Context Protocol": {
+        "mean": 3.0695344038260153,
+        "std": 0.013260121758524623,
+        "count": 45
+      },
+      "AI-Powered Screenshot to Code: Tools and Techniques": {
+        "mean": 3.0815329279175123,
+        "std": 0.01685550959969809,
+        "count": 45
+      },
+      "GraphRAG and Multi-Agent Systems: Advanced AI Architecture": {
+        "mean": 3.082165347145883,
+        "std": 0.015525406277203788,
+        "count": 45
+      }
+    }
+  },
+  "visualizations_generated": [
+    "heatmap_expected_rating.png",
+    "distribution_analysis.png",
+    "boxplot_analysis.png",
+    "correlation_matrix.png"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-19T22:35:04.988519",
+    "total_personas": 15,
+    "total_contents": 5,
+    "repetitions": 3,
+    "total_evaluations": 225
+  },
+  "statistics": {
+    "expected_rating": {
+      "mean": 3.077867764804974,
+      "std": 0.01568883277942852,
+      "min": 3.0103427758620196,
+      "max": 3.1060164488372877,
+      "median": 3.0801087355257435
+    },
+    "most_likely_rating": {
+      "mode": 4,
+      "distribution": {
+        "4": 219,
+        "5": 6
+      }
+    }
+  },
+  "by_persona": {
+    "persona_001": {
+      "name": "Alex Johnson",
+      "count": 15,
+      "mean_rating": 3.0880889755499745,
+      "std_rating": 0.011499759452000545
+    },
+    "persona_002": {
+      "name": "김서연",
+      "count": 15,
+      "mean_rating": 3.076788683486089,
+      "std_rating": 0.011420569822467868
+    },
+    "persona_003": {
+      "name": "田中健太 (Tanaka Kenta)",
+      "count": 15,
+      "mean_rating": 3.0648951401121933,
+      "std_rating": 0.024943241626204822
+    },
+    "persona_004": {
+      "name": "Hans Müller",
+      "count": 15,
+      "mean_rating": 3.0681290561972956,
+      "std_rating": 0.009595459971627088
+    },
+    "persona_005": {
+      "name": "Priya Sharma",
+      "count": 15,
+      "mean_rating": 3.0751712771094977,
+      "std_rating": 0.01185495408249079
+    },
+    "persona_006": {
+      "name": "Carlos Santos",
+      "count": 15,
+      "mean_rating": 3.0687608566394093,
+      "std_rating": 0.009203958198787754
+    },
+    "persona_007": {
+      "name": "Emily Roberts",
+      "count": 15,
+      "mean_rating": 3.086890113734379,
+      "std_rating": 0.010668683533868292
+    },
+    "persona_008": {
+      "name": "Sophie Tremblay",
+      "count": 15,
+      "mean_rating": 3.0820456534218086,
+      "std_rating": 0.0073786472556149766
+    },
+    "persona_009": {
+      "name": "Wei Zhang",
+      "count": 15,
+      "mean_rating": 3.0828233623412014,
+      "std_rating": 0.008938909315289404
+    },
+    "persona_010": {
+      "name": "Pierre Dubois",
+      "count": 15,
+      "mean_rating": 3.0855489996972083,
+      "std_rating": 0.010093162021915231
+    },
+    "persona_011": {
+      "name": "Olivia Chen",
+      "count": 15,
+      "mean_rating": 3.082276841688668,
+      "std_rating": 0.014738272115019697
+    },
+    "persona_012": {
+      "name": "Dr. Michael Lee",
+      "count": 15,
+      "mean_rating": 3.05947623718216,
+      "std_rating": 0.024692905499548223
+    },
+    "persona_013": {
+      "name": "Lars van der Berg",
+      "count": 15,
+      "mean_rating": 3.077494771078255,
+      "std_rating": 0.01121799203808881
+    },
+    "persona_014": {
+      "name": "박지훈",
+      "count": 15,
+      "mean_rating": 3.088695415097705,
+      "std_rating": 0.010119009154438917
+    },
+    "persona_015": {
+      "name": "Li Wei",
+      "count": 15,
+      "mean_rating": 3.0809310887387635,
+      "std_rating": 0.011161194601741387
+    }
+  },
+  "by_content": {
+    "claude-code-best-practices": {
+      "title": "Claude Code Best Practices: AI-Powered Development Workflow",
+      "count": 45,
+      "mean_rating": 3.086109441155563,
+      "std_rating": 0.009019617642817872
+    },
+    "data-mesh-vs-warehouse": {
+      "title": "Data Mesh vs Data Warehouse: Architectural Decision Framework",
+      "count": 45,
+      "mean_rating": 3.069996703979898,
+      "std_rating": 0.015305600223180527
+    },
+    "google-analytics-mcp": {
+      "title": "Automating Google Analytics with Model Context Protocol",
+      "count": 45,
+      "mean_rating": 3.0695344038260153,
+      "std_rating": 0.013260121758524623
+    },
+    "screenshot-to-code": {
+      "title": "AI-Powered Screenshot to Code: Tools and Techniques",
+      "count": 45,
+      "mean_rating": 3.0815329279175123,
+      "std_rating": 0.01685550959969809
+    },
+    "graphrag-agentic-ai": {
+      "title": "GraphRAG and Multi-Agent Systems: Advanced AI Architecture",
+      "count": 45,
+      "mean_rating": 3.082165347145883,
+      "std_rating": 0.015525406277203788
+    }
+  }
+}

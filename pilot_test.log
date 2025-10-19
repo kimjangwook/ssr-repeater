@@ -1,0 +1,120 @@
+
+======================================================================
+RUNNING TEST SURVEY (2 personas × 2 contents × 2 reps)
+======================================================================
+
+22:25:03 | INFO     | Configuration loaded: model=gpt-4o-mini, repetitions=3
+22:25:03 | INFO     | Configuration loaded: gpt-4o-mini
+22:25:03 | INFO     | OpenAI client initialized with LLM model: gpt-4o-mini, Embedding model: text-embedding-3-small
+22:25:03 | INFO     | SSRRater initialized with 5 anchors, model=gpt-4o-mini, embedding=text-embedding-3-small
+22:25:03 | INFO     | Loading personas from data/personas.json
+22:25:03 | INFO     | Loading personas from data/personas.json
+22:25:03 | INFO     | Loaded 15 personas
+22:25:03 | INFO     | Loading content from data/content.json
+22:25:03 | INFO     | Loading content from data/content.json
+22:25:03 | INFO     | Loaded 5 content items
+22:25:03 | INFO     | Limited to 2 personas
+22:25:03 | INFO     | Limited to 2 contents
+
+======================================================================
+SSR SURVEY SIMULATION
+======================================================================
+Personas:     2
+Contents:     2
+Repetitions:  2
+Total Evals:  8
+Output Dir:   data/results
+======================================================================
+
+22:25:03 | INFO     | SurveySimulator initialized: 2 personas × 2 contents × 2 repetitions = 8 total evaluations
+22:25:03 | INFO     | Starting survey execution: 8 evaluations
+22:25:03 | INFO     | Results will be saved to: data/results
+Survey Progress:   0%|          | 0/8 [00:00<?, ?eval/s]Survey Progress:  12%|█▎        | 1/8 [00:03<00:23,  3.35s/eval]Survey Progress:  25%|██▌       | 2/8 [00:05<00:17,  2.91s/eval]Survey Progress:  38%|███▊      | 3/8 [00:08<00:13,  2.61s/eval]Survey Progress:  50%|█████     | 4/8 [00:10<00:09,  2.43s/eval]Survey Progress:  62%|██████▎   | 5/8 [00:12<00:07,  2.47s/eval]Survey Progress:  75%|███████▌  | 6/8 [00:16<00:05,  2.80s/eval]Survey Progress:  88%|████████▊ | 7/8 [00:19<00:02,  2.84s/eval]Survey Progress: 100%|██████████| 8/8 [00:21<00:00,  2.59s/eval]Survey Progress: 100%|██████████| 8/8 [00:21<00:00,  2.68s/eval]
+22:25:03 | INFO     | Initializing anchor embeddings...
+22:25:03 | INFO     | Starting batch embedding for 5 texts
+22:25:03 | INFO     | Generated embedding: dimension=1536, tokens used: 45
+22:25:04 | INFO     | Generated embedding: dimension=1536, tokens used: 57
+22:25:04 | INFO     | Generated embedding: dimension=1536, tokens used: 53
+22:25:04 | INFO     | Generated embedding: dimension=1536, tokens used: 48
+22:25:04 | INFO     | Generated embedding: dimension=1536, tokens used: 51
+22:25:04 | INFO     | Batch 1 completed: 5/5 total
+22:25:04 | INFO     | Batch embedding completed: 5 embeddings generated
+22:25:04 | SUCCESS  | Successfully initialized 5 anchor embeddings
+22:25:04 | INFO     | Rating persona=persona_001, content=claude-code-best-practices
+22:25:06 | INFO     | Generated response: 467 characters, tokens used: 339
+22:25:06 | INFO     | Starting batch embedding for 1 texts
+22:25:06 | INFO     | Generated embedding: dimension=1536, tokens used: 79
+22:25:06 | INFO     | Batch 1 completed: 1/1 total
+22:25:06 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:06 | INFO     | Rating persona=persona_001, content=claude-code-best-practices
+22:25:09 | INFO     | Generated response: 518 characters, tokens used: 345
+22:25:09 | INFO     | Starting batch embedding for 1 texts
+22:25:09 | INFO     | Generated embedding: dimension=1536, tokens used: 87
+22:25:09 | INFO     | Batch 1 completed: 1/1 total
+22:25:09 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:09 | INFO     | Rating persona=persona_001, content=data-mesh-vs-warehouse
+22:25:11 | INFO     | Generated response: 493 characters, tokens used: 336
+22:25:11 | INFO     | Starting batch embedding for 1 texts
+22:25:11 | INFO     | Generated embedding: dimension=1536, tokens used: 80
+22:25:11 | INFO     | Batch 1 completed: 1/1 total
+22:25:11 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:11 | INFO     | Rating persona=persona_001, content=data-mesh-vs-warehouse
+22:25:13 | INFO     | Generated response: 574 characters, tokens used: 355
+22:25:13 | INFO     | Starting batch embedding for 1 texts
+22:25:13 | INFO     | Generated embedding: dimension=1536, tokens used: 99
+22:25:13 | INFO     | Batch 1 completed: 1/1 total
+22:25:13 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:13 | INFO     | Rating persona=persona_002, content=claude-code-best-practices
+22:25:15 | INFO     | Generated response: 495 characters, tokens used: 345
+22:25:15 | INFO     | Starting batch embedding for 1 texts
+22:25:16 | INFO     | Generated embedding: dimension=1536, tokens used: 87
+22:25:16 | INFO     | Batch 1 completed: 1/1 total
+22:25:16 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:16 | INFO     | Saved intermediate results: 5 records to data/results/intermediate_results_20251019_222516.json
+22:25:16 | INFO     | Rating persona=persona_002, content=claude-code-best-practices
+22:25:19 | INFO     | Generated response: 437 characters, tokens used: 335
+22:25:19 | INFO     | Starting batch embedding for 1 texts
+22:25:19 | INFO     | Generated embedding: dimension=1536, tokens used: 77
+22:25:19 | INFO     | Batch 1 completed: 1/1 total
+22:25:19 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:19 | INFO     | Rating persona=persona_002, content=data-mesh-vs-warehouse
+22:25:21 | INFO     | Generated response: 669 characters, tokens used: 365
+22:25:21 | INFO     | Starting batch embedding for 1 texts
+22:25:22 | INFO     | Generated embedding: dimension=1536, tokens used: 111
+22:25:22 | INFO     | Batch 1 completed: 1/1 total
+22:25:22 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:22 | INFO     | Rating persona=persona_002, content=data-mesh-vs-warehouse
+22:25:24 | INFO     | Generated response: 570 characters, tokens used: 353
+22:25:24 | INFO     | Starting batch embedding for 1 texts
+22:25:24 | INFO     | Generated embedding: dimension=1536, tokens used: 99
+22:25:24 | INFO     | Batch 1 completed: 1/1 total
+22:25:24 | INFO     | Batch embedding completed: 1 embeddings generated
+22:25:24 | INFO     | Survey complete: 8 successful, 0 failed
+22:25:24 | INFO     | OpenAI client closed
+Traceback (most recent call last):
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/examples/run_survey.py", line 230, in <module>
+    main()
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/examples/run_survey.py", line 214, in main
+    asyncio.run(run_test_survey())
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/examples/run_survey.py", line 130, in run_test_survey
+    await run_full_survey(
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/examples/run_survey.py", line 102, in run_full_survey
+    results = await simulator.run_survey(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/src/survey/simulator.py", line 244, in run_survey
+    self._save_results(self.results, output_path)
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/src/survey/simulator.py", line 344, in _save_results
+    self._save_csv(results, csv_file)
+  File "/Users/jangwook/Documents/workspace/www.jangwook.net/research/ssr-repeater/src/survey/simulator.py", line 387, in _save_csv
+    "prob_1": r.probability_distribution.get(1, 0),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'get'
